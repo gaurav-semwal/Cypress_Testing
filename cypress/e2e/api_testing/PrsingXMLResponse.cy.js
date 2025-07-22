@@ -12,11 +12,10 @@ describe("Parsing XML", () => {
       body: xmlPayload,
       headers: {
         "Content-Type": "application/xml",
-        accept: "application/xml",
+        'accept': "application/xml",
       },
     }).then((response) => {
       expect(response.status).to.eq(200);
-      expect(response);
       parser.parseString(response.body, (err, result) => {
         petid = result.Pet.id;
       });
@@ -30,10 +29,9 @@ describe("Parsing XML", () => {
       headers: { 'accept': "application/xml" },
     }).then((response) => {
       expect(response.status).to.eq(200);
-      expect(response);
       parser.parseString(response.body, (err, result) => {
-        expect(result.Pet.id).to.eq(petid);
-        expect(result.Pet.name).to.eq("doggie");
+        expect(result.Pet.id).equal(petid);
+        expect(result.Pet.name).equal("doggie");
       });
     });
   });
