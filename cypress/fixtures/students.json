@@ -1,0 +1,71 @@
+
+  {
+    "id": 1,
+    "name": "Alice Sharma",
+    "location": "Delhi",
+    "phone": "9876543210",
+    "courses": ["JavaScript", "React"]
+  },
+  {
+    "id": 2,
+    "name": "Rahul Mehta",
+    "location": "Mumbai",
+    "phone": "9123456789",
+    "courses": ["Python", "Django"]
+  },
+  {
+    "id": 3,
+    "name": "Sneha Kapoor",
+    "location": "Bangalore",
+    "phone": "9988776655",
+    "courses": ["Cypress", "API Testing"]
+  },
+  {
+    "id": 4,
+    "name": "Amit Verma",
+    "location": "Hyderabad",
+    "phone": "9871234567",
+    "courses": ["Java", "Spring Boot"]
+  },
+  {
+    "id": 5,
+    "name": "Neha Gupta",
+    "location": "Chennai",
+    "phone": "9012345678",
+    "courses": ["Figma", "UI Design"]
+  },
+  {
+    "id": 6,
+    "name": "Gaurav Singh",
+    "location": "Pune",
+    "phone": "9612345678",
+    "courses": ["HTML", "CSS"]
+  },
+  {
+    "id": 7,
+    "name": "Karan Joshi",
+    "location": "Noida",
+    "phone": "9512345678",
+    "courses": ["Node.js", "Express.js"]
+  },
+  {
+    "id": 8,
+    "name": "Pooja Rani",
+    "location": "Jaipur",
+    "phone": "9412345678",
+    "courses": ["SQL", "Database Design"]
+  },
+  {
+    "id": 9,
+    "name": "Ravi Kumar",
+    "location": "Ahmedabad",
+    "phone": "9312345678",
+    "courses": ["Postman", "API Automation"]
+  },
+  {
+    "id": 10,
+    "name": "Divya Nair",
+    "location": "Kochi",
+    "phone": "9212345678",
+    "courses": ["Git", "GitHub"]
+  }
