@@ -10,6 +10,10 @@ describe("Authentication", () => {
     }).then((response) => {
       expect(response.status).to.eq(200);
       expect(response.body.authenticated).to.eq(true);
+
+      // expect(response.body.user).eq("postman");
+      // expect(response.body.password).eq("password");
+      // console.log("Checking the response by SEMWAL:", response);
     });
   });
 
