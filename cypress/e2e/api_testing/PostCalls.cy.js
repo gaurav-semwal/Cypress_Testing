@@ -67,3 +67,27 @@ describe("API Testing", () => {
     });
   });
 });
+
+//   it("Approach4, using fixtures with dynamic data", () => {
+//     cy.fixture("semwal").then((data) => {
+//       const requestSemwal = {
+//         tourist_name: data.tourist_name,
+//         tourist_email: data.tourist_email,
+//         tourist_location: data.tourist_location,
+//         userId: data.userId,
+//       };
+//       cy.request({
+//         method: "POST",
+//         url: "https://jsonplaceholder.typicode.com/posts",
+//         body: requestSemwal,
+//       }).then((response) => {
+//         expect(response.status).to.eq(201);
+//         expect(response.body.tourist_name).to.eq(requestSemwal.tourist_name);
+//         expect(response.body.tourist_email).to.eq(requestSemwal.tourist_email);
+//         expect(response.body.tourist_location).to.eq(requestSemwal.tourist_location);
+//         expect(response.body).has.property('tourist_email', requestSemwal.tourist_email)
+//         expect(response.body).to.have.property('tourist_email', requestSemwal.tourist_email)
+//         console.log("Response Body:", response.body);
+//       });
+//     });
+//   });

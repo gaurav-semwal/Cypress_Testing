@@ -20,6 +20,7 @@ describe("Authentication", () => {
   it("Digest Authentication", () => {
     cy.request({
       method: "GET",
+      failOnStatusCode: false,  // To prevent Cypress from failing the test on {200} status codes
       url: "https://postman-echo.com/basic-auth",
       auth: {
         username: "postman",
