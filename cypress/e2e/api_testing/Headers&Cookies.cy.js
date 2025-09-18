@@ -32,11 +32,4 @@ describe("API TESTING FOR HEADERS & COOKIES", () => {
       authToken = response.body.message;
     });
   });
-
-
-
-
-
-
-
 });
